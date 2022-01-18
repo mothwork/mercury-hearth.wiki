@@ -7,22 +7,22 @@
 ## 2. Hosting on Heroku
 * It is hosted on Heroku
 
-## Projects
+## 3. Projects
 * A logged in user can see all of their projects.
 * A logged in user can create a new, empty project.
 * A logged in user can edit any of their projects names or descriptions.
 * A logged in user can delete any of their projects.
 
-## Pages with templates
+## 4. Pages with templates
 * A logged in user can see all of their created pages. 
 * A logged in user can create a page. 
 * A logged in user can edit their page content.
 * A logged in user can delete their pages.
 
-## Cards
+## 5. Cards
 * A logged in user can create a new card on a page.
 * A logged in user can edit a card's title, description, or image.
 * A logged in user can delete a card.
 
-## Search
+## 6. Search
 * A logged in user can search all of the pages
