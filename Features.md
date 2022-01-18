@@ -20,19 +20,9 @@
 * A logged in user can delete their pages.
 
 ## Cards
-* A logged in user can create a new card on a page or a board.
+* A logged in user can create a new card on a page.
 * A logged in user can edit a card's title, description, or image.
 * A logged in user can delete a card.
 
-## Boards
-* A logged in user can see all of their boards.
-* A logged in user can create a board.
-* A logged in user can add or remove a card to a board.
-* A logged in user can delete a board.
-
-
-## Stretch
-
-### Blocks
-
-### Cards
+## Search
+* A logged in user can search all of the pages
