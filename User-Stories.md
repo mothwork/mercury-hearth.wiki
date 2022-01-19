@@ -18,7 +18,7 @@
 # Projects
 
 * As a logged in user, I want to be able to see all created projects from the home page
- * So that I can decide which project to work on.
+  * So that I can decide which project to work on.
 
 * As a logged in user, I want to see the option to create a new project
   * So that I can start something new.
@@ -34,7 +34,7 @@
 # Pages
 
 * As a logged in user, I want to be able to see all created pages from the selected project page.
- * So that I can decide which page to work on.
+  * So that I can decide which page to work on.
 
 * As a logged in user, I want to see the option to create a new page
   * So that I can start something new.
@@ -50,7 +50,7 @@
 ## Cards
 
 * As a logged in user, I want to be able to see all created Cards from a selected page.
- * So that I can douse myself in creative energies.
+  * So that I can douse myself in creative energies.
 
 * As a logged in user, I want to see the option to create a new card
   * So that I can start something new.
