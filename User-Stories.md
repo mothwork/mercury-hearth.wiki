@@ -29,6 +29,8 @@
 * As as logged in user, I want to see the option to edit a project's title and description
   * So that I can update projects to make them more relevant.
 
+***
+
 # Pages
 
 * As a logged in user, I want to be able to see all created pages from the selected project page.
@@ -42,6 +44,8 @@
 
 * As as logged in user, I want to see the option to edit a page's title and content
   * So that I can update pages as I work on them.
+
+***
 
 ## Cards
 
@@ -57,6 +61,7 @@
 * As as logged in user, I want to see the option to edit a card's title, description, and picture
   * So that I can update Cards as I work on them.
 
+***
 
 ## Search
 
