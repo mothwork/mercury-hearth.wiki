@@ -4,8 +4,7 @@
 |----------------|---------------|-----------------------|
 | id             | int           | not null, primary key |
 | email          | string(250)   | not null, unique      |
-| firstName      | string(100)   | not null              |
-| lastName       | string(250)   | not null              |
+| username       | string(100)   | not null              |
 | hashedPassword | string.binary | not null              |
 
 
